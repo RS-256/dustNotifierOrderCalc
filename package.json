@@ -12,12 +12,12 @@
     "format": "biome format --write ./src"
   },
   "dependencies": {
-    "vue": "^3.5.47"
+    "vue": "^3.5.48"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.11",
     "@types/node": "^26.6.12",
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "typescript": "~5.8.3",
     "vite": "^8.4.4",
     "vue-tsc": "^3.4.3"
